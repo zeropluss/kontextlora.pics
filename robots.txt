@@ -1,0 +1,26 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://kontextlora.pics/sitemap.xml
+
+# Disallow sensitive areas
+Disallow: /admin/
+Disallow: /api/
+Disallow: /private/
+Disallow: /*.log$
+
+# Allow important pages
+Allow: /pages/
+Allow: /blog/
+Allow: /assets/
+
+# Crawl-delay for respectful crawling
+Crawl-delay: 1
+
+# Special rules for search engines
+User-agent: Googlebot
+Crawl-delay: 1
+
+User-agent: Bingbot
+Crawl-delay: 2
